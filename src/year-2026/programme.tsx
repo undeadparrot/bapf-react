@@ -5,7 +5,7 @@ export const PROGRAMME: ProgrammeDay[] = [
     title: "11 Dec (Friday)",
     features: [
       "6:30 PM | Tony Meintjes Opening Talk | Karoolkie Kelder Gallery",
-      "8:00 PM | Alastair McLachlan Talk - Tickets | Karoolkie Kelder Gallery",
+      "8:00 PM | Alastair Mclachlan Talk - Tickets | Karoolkie Kelder Gallery",
       " (...)  | Dinner at the Karoolkie"
     ],
   },

@@ -81,7 +81,7 @@ function TheArt__Alastair2026() {
         <p>
           <strong>“TICKETS”</strong> <br />
           <strong>DRIVE-IN-RY</strong> by <br />
-          <strong>Alastair McLachlan</strong>
+          <strong>Alastair Mclachlan</strong>
         </p>
       </HeroQuote>
       <div className="TheArt__Alastair2026">
@@ -93,9 +93,9 @@ function TheArt__Alastair2026() {
         <br />
         
         <div>
-          <p>Alastair McLachlan’s exhibition explores South Africa’s forgotten Drive-ins, once symbols of freedom, adventure and imagination, now slowly fading into history. Through haunting images of decay and neglect, the work reflects on memory, nostalgia and the disappearance of these unique cultural spaces.</p>
+          <p>Alastair Mclachlan’s exhibition explores South Africa’s forgotten Drive-ins, once symbols of freedom, adventure and imagination, now slowly fading into history. Through haunting images of decay and neglect, the work reflects on memory, nostalgia and the disappearance of these unique cultural spaces.</p>
 
-          <p>Drawn to the beauty of abandonment and the slow decay of these once vibrant places, McLachlan revisits the forgotten landscapes of South Africa’s Drive-ins, uncovering their stories and the magic that remains in their ruins.</p>
+          <p>Drawn to the beauty of abandonment and the slow decay of these once vibrant places, Mclachlan revisits the forgotten landscapes of South Africa’s Drive-ins, uncovering their stories and the magic that remains in their ruins.</p>
 
           <p>The exhibition presents a collection of alternative photographic printing processes alongside traditional silver gelatin prints, adding texture, depth and a timeless quality to these evocative images.</p>
 

@@ -1115,29 +1115,29 @@ export const IMAGES = {
 
   alastairSquareJpeg: {
     filename: alastairSquareJpeg,
-    title: "Portrait of Alastair McLachlan",
-    description: "Portrait of Alastair McLachlan ©️ Copyright Alastair McLachlan"
+    title: "Portrait of Alastair Mclachlan",
+    description: "Portrait of Alastair Mclachlan ©️ Copyright Alastair Mclachlan"
   },
 
   bapf2026ArtAlastair1Exit: {
     filename: bapf2026ArtAlastair1ExitJpeg,
-    title: "Photo by Alastair McLachlan",
-    description: "Photo by Alastair McLachlan ©️ Copyright Alastair McLachlan",
+    title: "Photo by Alastair Mclachlan",
+    description: "Photo by Alastair Mclachlan ©️ Copyright Alastair Mclachlan",
   },
   bapf2026ArtAlastair2Start: {
     filename: bapf2026ArtAlastair2StartJpeg,
-    title: "Photo by Alastair McLachlan",
-    description: "Photo by Alastair McLachlan ©️ Copyright Alastair McLachlan",
+    title: "Photo by Alastair Mclachlan",
+    description: "Photo by Alastair Mclachlan ©️ Copyright Alastair Mclachlan",
   },
   bapf2026ArtAlastair3: {
     filename: bapf2026ArtAlastair3Jpeg,
-    title: "Photo by Alastair McLachlan",
-    description: "Photo by Alastair McLachlan ©️ Copyright Alastair McLachlan",
+    title: "Photo by Alastair Mclachlan",
+    description: "Photo by Alastair Mclachlan ©️ Copyright Alastair Mclachlan",
   },
   bapf2026ArtAlastair4Wreck: {
     filename: bapf2026ArtAlastair4WreckJpeg,
-    title: "Photo by Alastair McLachlan",
-    description: "Photo by Alastair McLachlan ©️ Copyright Alastair McLachlan",
+    title: "Photo by Alastair Mclachlan",
+    description: "Photo by Alastair Mclachlan ©️ Copyright Alastair Mclachlan",
   },
   
   

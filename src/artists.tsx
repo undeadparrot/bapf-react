@@ -178,7 +178,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
     ),
   },
   AlastairMclachlan: {
-    name: "Alastair McLachlan",
+    name: "Alastair Mclachlan",
     imageSquare: IMAGES.alastairSquareJpeg,
     image2: IMAGES.alastairSquareJpeg,
     description: (
