@@ -16,6 +16,7 @@ export default defineConfig({
   },
   plugins: [react(),
     ViteImageOptimizer({
+      exclude: /poster/,
       cache: true,
       cacheLocation: '.imagecache',
     }),],
