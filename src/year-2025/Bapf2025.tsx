@@ -216,11 +216,11 @@ export function Bapf2025App() {
             some of the most respected names in South African photography,
             including Obie Oberholzer, Josie Borain, Guy Tillim, Gavin
             Furlonger, Dennis Da Silva, Tim Hopwood, Tiaan van Deventer,Derek
-            Gripper , Luke Kammies, Noaln Lister, Herman Van Wyk and Graham
+            Gripper , Luke Kammies, Nolan Lister, Herman Van Wyk and Graham
             Abbott who had opened their own exhibitions, Here a list of some of
             the other famous photographers we have have exhibitions held over
-            the years Roger Ballen, David Goldbladt, Jurgen Schadenberg, All
-            Drum magazine photographers, Billy Monk, Paul Wineberg, Rashied
+            the years Roger Ballen, David Goldblatt, Jurgen Schadenberg, All
+            Drum magazine photographers, Billy Monk, Paul Weinberg, Rashied
             Lombard, Gerda Genis, Robert Koen, Roy Zetisky, Johan Wilke, John
             Hog, Rodger Bosch, Paul Alberts, to name a few.
           </p>

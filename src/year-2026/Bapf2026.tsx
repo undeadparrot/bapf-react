@@ -174,13 +174,13 @@ export function Bapf2026App() {
             some of the most respected names in South African photography,
             including Tony Meintjes, Ajay Lalu, Obie Oberholzer, Josie Borain,
             Guy Tillim, Gavin Furlonger, Dennis Da Silva, Tim Hopwood, Tiaan van
-            Deventer, Derek Gripper, Luke Kammies, Noaln Lister, Herman Van Wyk
+            Deventer, Derek Gripper, Luke Kammies, Nolan Lister, Herman Van Wyk
             and Graham Abbott who had opened their own exhibitions, Here a list
             of some of the other famous photographers we have have exhibitions
-            held over the years Roger Ballen, David Goldbladt, Jurgen
+            held over the years Roger Ballen, David Goldblatt, Jurgen
             Schadenberg, All Drum magazine photographers, Billy Monk, Paul
-            Wineberg, Rashied Lombard, Gerda Genis, Robert Koen, Roy Zetisky,
-            Johan Wilke, John Hog, Rodger Bosch, Paul Alberts, to name a few.
+            Weinberg, Rashid Lombard, Gerda Genis, Robert Koen, Roy Zetisky,
+            Johan Wilke, John Hogg, Rodger Bosch, Paul Alberts, to name a few.
           </p>
           <p>
             This year’s festival runs from <strong>Friday 11</strong> to{" "}
