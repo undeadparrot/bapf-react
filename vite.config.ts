@@ -7,6 +7,6 @@ export default defineConfig({
   build: {},
   plugins: [react(),
     ViteImageOptimizer({
-      /* pass your config */
+      cache: true,
     }),],
 })
