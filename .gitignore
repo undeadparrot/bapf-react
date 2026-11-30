@@ -1,3 +1,7 @@
+# cache things
+.DS_STORE
+.my_history
+
 # Logs
 logs
 *.log
