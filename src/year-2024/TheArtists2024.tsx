@@ -14,7 +14,7 @@ export function TheArtists2024() {
     >
       <p>
         The Festival features some of South Africa’s, and the world’s, most
-        beloved analog photographers known for their ability to capture and
+        beloved analogue photographers known for their ability to capture and
         portray scenes that have inspired people across the globe.
       </p>
 

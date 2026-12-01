@@ -16,8 +16,8 @@ export function TheVenue2024() {
       </aside>
       <main>
         <p>
-          The Karooljie Kelder is a Beautiful Wine Celler in the center of
-          Barrydale designed by the famous Architect Etiam Bruwer and built by
+          The Karoolkie Kelder Gallery is a beautiful wine cellar in the centre of
+          Barrydale designed by the famous architect Etienne Bruwer and built by
           the owner Gerald Phillips.
         </p>
 
@@ -27,20 +27,20 @@ export function TheVenue2024() {
         </p>
 
         <p>
-          The Gallery space had two 30 meter long walls for hanging artworks and
+          The Gallery space had two 30-meter-long walls for hanging artworks and
           provides an open lower part for presentations, film projections and
           discussions.
         </p>
 
         <p>
-          During the festival, the large doors allow access for accessing the
+          During the festival, large doors allow access to the
           space for props and vehicles as part of the photo shoot workshops
           being held.
         </p>
 
         <p>
-          The space is also a rental venue for functions, please
-          graham@bapf.co.za for inquiries.
+          The space is also a rental venue for functions, please <a href="mailto:grahamabbottphoto@gmail.com">contact</a>
+          Graham Abbott for inquiries.
         </p>
       </main>
       <aside className="TheVenueOtherPictures">

@@ -207,7 +207,7 @@ export function Bapf2025App() {
           <p>
             Now in its 6th year, the Barrydale Analog Photography Festival
             (BAPF) returns this December for a week-long celebration of pure
-            analog image-making in one of South Africa’s most character-filled
+            analogue image-making in one of South Africa’s most character-filled
             towns – Barrydale, nestled between mountain and desert.
           </p>
           <p>
@@ -231,11 +231,11 @@ export function Bapf2025App() {
             <ul>
               <li>
                 The much-loved <strong>Karoolkie Kelder Gallery</strong> (home
-                of BAPF for the past 4 years)
+                of BAPF for the past four years)
               </li>
               <li>
                 The <strong>Barrydale Info Centre</strong>, dedicated to hybrid
-                analog-digital work
+                analogue-digital work
               </li>
               <li>
                 A <strong>historic building</strong> in Van Riebeek Street used
@@ -246,21 +246,20 @@ export function Bapf2025App() {
           <p>
             The festival based in the Karoolkie cellar features exhibitions,
             workshops and talks, books, cameras and photographs for sale, old
-            movie screenings, and a mobile darkroom. See schedule below.
+            movie screenings, and a mobile darkroom.
           </p>
           <p>
             The festival was created by visionary photographer Graham Abbott, an
-            analog entrepreneur with a passion for non-digital cameras and
-            vintage analog technology including turntables, VHS machines,
+            analogue entrepreneur with a passion for non-digital cameras and
+            vintage analogue technology including turntables, VHS machines,
             typewriters and movie projectors.
           </p>
           <p>
             ‘Despite everything going digital, there is a powerful awakening
             among all generations of the craft of a hand-printed picture made
-            with patience and skill,’ says Abbott. ‘The Barrydale Analog
+            with patience and skill,’ says Abbott. ‘The Barrydale Analogue
             Photography Festival is bringing old and new work under one roof for
-            public appreciation and to inspire a new era of analog
-            photographers.’
+            public appreciation and to inspire a new era of analogue photographers.’
           </p>
           <aside className="TheFestival__videothing">
             <p>
@@ -283,7 +282,7 @@ export function Bapf2025App() {
               allowfullscreen
             ></iframe>
           </aside>
-          <BapfImg imageInfo={IMAGES.TheCellerShoot1} />
+          <BapfImg imageInfo={IMAGES.TheCellarShoot1} />
         </Article>
         <CommunityAndYouth2025 />
         <ClosingCelebration2025 />

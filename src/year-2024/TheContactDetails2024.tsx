@@ -24,7 +24,7 @@ export function TheContactDetails2024() {
         <dl>
           <dt>Email</dt>
           <dd>
-            <a href="mailto:graham@bapf.co.za">graham@bapf.co.za</a>
+            <a href="mailto:grahamabbottphoto@gmail.com">grahamabbottphoto@gmail.com</a>
           </dd>
           <dt>Phone</dt>
           <dd>084 777 6470</dd>

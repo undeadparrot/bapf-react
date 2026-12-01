@@ -108,7 +108,7 @@ export function TheArt2025Masonry() {
       <main >
         <p className="TheArt__hideonmobile">
           The Festival has on display some of the very best photographic pieces
-          from South Africa’s highly talented analog photographers.
+          from South Africa’s highly talented analogue photographers.
         </p>
 
         <p className="TheArt__hideonmobile">

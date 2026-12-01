@@ -54,7 +54,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
         </p>
         <p>
           His return to analogue photography began four years ago at the
-          Barrydale Analogue Photo Festival, where Graham Abbot inspired him to
+          Barrydale Analogue Photography Festival, where Graham Abbot inspired him to
           pick up film again. This talk is also a tribute to Graham, whose
           enthusiasm sparked a renewed passion that continues to shape Ajay’s
           photographic journey.
@@ -191,7 +191,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
         </p>
         <p>
           His current focus as a photographer remains with these two long term
-          themed projects: The South African Drive-in story and portraits of the
+          themed projects: The South African drive-in story and portraits of the
           Johannesburg inner city, and he is in the process of compiling these
           works into books. At the heart both these projects are documentary in
           nature, preferring candid and un-staged observations, albeit from
@@ -227,11 +227,11 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
           Sean Wilson is a Cape Town based photographer who works primarily, but
           not exclusively, with analogue photographic processes. Over the last
           two decades he has also worked in various genres of commercial
-          photography. Recently he has been working with the Nineteenth Century
-          process Wet Plate Collodion. His latest venture - Silverlight Cape
+          photography. Recently he has been working with the nineteenth-century
+          wet-plate collodion process. His latest venture - Silverlight Cape
           Town - is a studio and darkroom space in The Bijou building in
-          Observatory which offers Ambrotype Portraits and other Analogue
-          Photography services.
+          Observatory, Cape Town which offers ambrotype portraits and other analogue
+          photography services.
         </p>
         <p>
           “My experience of the world is that it is fundamentally mysterious and
@@ -245,12 +245,12 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
         </p>
         <p>
           Sean previously appeared at BAPF 2023 to present workshops introducing
-          large format photography, and gave a talk about his journey to
+          large-format photography, and gave a talk about his journey to
           becoming a practitioner of wetplate photography - or as he says: 'the
           most inconvenient way of taking a picture'.
           <em>
-            This year Sean will be demonstrating and instructing a workshop on
-            the historical wetplate photography process.
+            In 2024 and 2025 Sean kindly held demonstrations of his methods
+            and instructed a workshop on the historical wet-plate photography process.
           </em>
         </p>
         <p>
@@ -261,32 +261,34 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
     ),
   },
   dennis: {
-    name: "Dennis da Silva",
+    name: "Dennis Da Silva",
     imageSquare: IMAGES.DennisSquare,
     image2: IMAGES.DennisSquare,
     description: (
       <>
         <p>
-          Dennis Da Silva. the unsung hero of South Africa’s Analog photography
-          world. Dennis will be exhibiting some of his own photography as well
+          Dennis Da Silva, the unsung hero of South Africa’s analogue photography
+          world, has previously exhibited some of his own photography as well
           as prints he has made for other famous photographers from around the
-          world and speaking on his life as a Master Black and White Printer and
-          the future of Analog Photography in the world of digital.{" "}
+          world, spoken to us about his life as a master black and white printer and
+          the future of analogue photography in the world of digital.{" "}
         </p>
         <p>
-          Dennis has hand printed Exhibition prints for photographers such as
-          David Goldblatt, Harry De Zitter, Jo Ratcliff, Sabelo Mlangeni, Gavin
-          Furlonger, Greg Marinovich ( Bang Bang club), Michael Meyersfeld.
-          Pierre Croquet, Ernest Cole Foundation, Jodi Bieber, John Brett Cohen,
+          Dennis has hand printed exhibition prints for photographers such as
+          David Goldblatt, Harry De Zitter, Jo Ractliffe, Sabelo Mlangeni, Gavin
+          Furlonger, Greg Marinovich (Bang Bang Club), Michael Meyersfeld.
+          Pierre Croquet, Ernest Cole Family Trust, Jodi Bieber, John Brett Cohen,
           Billy Monk Foundation and many more. He has also been the personal
-          printer for Roger Ballens for 45 years.{" "}
+          printer for Roger Ballen for 45 years.{" "}
         </p>
         <p>
           In 2008, Dennis was presented the “Sony Profoto Lifetime Achievement
-          Award ” and is the founder member and Judge of the World Sony Photo
-          Awards in France. He runs his Alternative Print Process company from
+          Award” and is the founder member and judge of the World Sony Photo
+          Awards in France. He runs his alternative print process company from
           Johannesburg.
         </p>
+        <p>Find out more about Dennis' workshops and services at his 
+          <a href="https://alternativeprintworkshop.co.za/">website</a>.</p>
       </>
     ),
   },
@@ -369,7 +371,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
           medium. He was a painter, metal smith, poet, musician, and songwriter,
           a man whose love for life made him the heart of any musical gathering.
           His passion for history and the surreal shone through in his vibrant
-          paintings, while his remarkable analog black-and-white photography —
+          paintings, while his remarkable analogue black-and-white photography —
           seldom exhibited during his lifetime — reveals a quieter, deeply
           observant side of his artistry.
         </p>
@@ -448,7 +450,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
         <p>
           Nikolai's long-time fascination with chemistry took a turn from
           pyrotechnics to the photographic when his teacher's gift of silver
-          nitrate (the key to analog photography) led him to historical
+          nitrate (the key to analogue photography) led him to historical
           photographic processes. Since then he's been doing it all from
           first-principles - building his camera, old fashioned flash-power, and
           brewing up his own photographic emulsions.
@@ -459,7 +461,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
           of photographic emulsions.
           <em>
             This year you participate in workshops and demonstrations on coating
-            dryplates by hand and making black & white slides from x-ray film by
+            dry plates by hand and making black & white slides from x-ray film by
             reversal processing.
           </em>
         </p>
@@ -489,7 +491,7 @@ export const ARTISTS: { [key: string]: ArtistProfileInfo } = {
         />
         <p>
           Luke first came to Barrydale to study under Graham Abbott and left
-          with a passion for analog. He has since been teaching these skills to
+          with a passion for analogue. He has since been teaching these skills to
           the next generation of photographers.
         </p>
         <p>

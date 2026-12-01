@@ -28,10 +28,10 @@ export function TheWorkshops2025() {
           </h3>
           <BapfImg imageInfo={IMAGES.AnalogWorkshop1} lightboxOnClick />
           <p>
-            Graham and David Chamberlain hosted the analog photography darkroom
+            Graham and David Chamberlain hosted the analogue photography darkroom
             processing and printing workshop at the Studio Barn. The workshop
             guided students through the black & white process of 35mm and 4×5“
-            film and the printing of 35 and medium format negatives onto fiber
+            film and the printing of 35mm and medium-format negatives onto fiber
             based photographic paper.
           </p>
       {/* <h3>
@@ -54,7 +54,7 @@ export function TheWorkshops2025() {
         </p>
         <p>
           Workshops will cost R3500 per person with limited seats available.
-          Large format camera will be provided, all materials and workshop
+          Large-format camera will be provided, all materials and workshop
           manual included.
           <br />
           To be held at the Barrydale Info-hub Tourism Centre, 1 Riebeek Street
@@ -93,20 +93,20 @@ export function TheWorkshops2025() {
         </p>
       </div> */}
       <h3>
-        <strong>Dryplate</strong> Workshop
+        <strong>Dry Plate</strong> Workshop
       </h3>
       <BapfImg imageInfo={IMAGES.DryplatePoster2024} lightboxOnClick />
       <div>
         <p>
-          Nikolai Nielsen will be demonstrating the historical dryplate coating
+          Nikolai Nielsen will be demonstrating the historical dry plate coating
           process, and teaching a workshop on how to shoot, process and print
-          your dryplate. Either glass plates or acetate film will be coated with
+          your dry plate. Either glass plates or acetate film will be coated with
           a photographic emulsion made to his own recipe. Experience photography
           like it's the 1880s!
         </p>
 
         <p>
-          Dryplates are an early ancestor of the film we use today, where
+          Dry Plates are an early ancestor of the film we use today, where
           gelatin is made sensitive to light and coated onto glass plates, metal
           or paper, then left to dry before use. The coated plates can be
           exposed whenever convenient and processed as we do today. The
@@ -162,12 +162,12 @@ export function TheWorkshops2025() {
         <p>
           Shoot and process x-ray sheet film into positive slides. This tricky
           process is made easier by newer and safer chemistry, and you'll have a
-          large format slide to show for it.
+          large-format slide to show for it.
         </p>
 
         <p>
           The images will be shot on x-ray sheet film, which is orthochromatic
-          and roughly 50 ISO. Large format view cameras will be used, and you
+          and roughly 50 ISO. Large-format view cameras will be used, and you
           will get a brief tutorial on how to use these challenging technical
           cameras.
         </p>

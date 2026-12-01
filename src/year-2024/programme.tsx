@@ -27,7 +27,7 @@ export const PROGRAMME: ProgrammeDay[] = [
     features: [
       "Sean Wilson Wetplate Workshop",
       "35mm Photo walk",
-      "Paper Negative large format photography",
+      "Paper Negative large-format photography",
     ],
   },
 

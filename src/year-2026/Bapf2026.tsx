@@ -114,7 +114,7 @@ export function Bapf2026App() {
       <main id="main-content" data-exposehiddenheadings={exposeHiddenHeadings}>
         <h1 className="HeroQuote">
           The <strong>Barrydale</strong> <br />
-          <strong>Analog</strong> Photo <br />
+          <strong>Analog</strong> Photography <br />
           Festival.
         </h1>
         <div className="BapfMainPoster BapfMainPoster--double">
@@ -124,6 +124,9 @@ export function Bapf2026App() {
         <div className="BapfMainPoster BapfMainPoster--double">
           <BapfImg imageInfo={IMAGES.bapf2026PosterGenevieve} hasBorder />
           <BapfImg imageInfo={IMAGES.bapf2026PosterAlastair} hasBorder />
+        </div>
+        <div className="BapfMainPoster BapfMainPoster--double">
+          <BapfImg imageInfo={IMAGES.bapf2026PosterTony} hasBorder />
         </div>
 
         <Article
@@ -164,7 +167,7 @@ export function Bapf2026App() {
           <p>
             Now in its <strong>7th year</strong>, the Barrydale Analog
             Photography Festival (BAPF) returns this December for a week-long
-            celebration of pure analog image-making in one of South Africa’s
+            celebration of pure analogue image-making in one of South Africa’s
             most character-filled towns – Barrydale, nestled between mountain
             and desert.
           </p>
@@ -172,15 +175,48 @@ export function Bapf2026App() {
             From its humble beginnings in 2020, BAPF has grown into a{" "}
             <strong>major showcase of film photography</strong>, proudly hosting
             some of the most respected names in South African photography,
-            including Tony Meintjes, Ajay Lalu, Obie Oberholzer, Josie Borain,
-            Guy Tillim, Gavin Furlonger, Dennis Da Silva, Tim Hopwood, Tiaan van
-            Deventer, Derek Gripper, Luke Kammies, Nolan Lister, Herman Van Wyk
-            and Graham Abbott who had opened their own exhibitions, Here a list
-            of some of the other famous photographers we have have exhibitions
-            held over the years Roger Ballen, David Goldblatt, Jurgen
-            Schadenberg, All Drum magazine photographers, Billy Monk, Paul
-            Weinberg, Rashid Lombard, Gerda Genis, Robert Koen, Roy Zetisky,
-            Johan Wilke, John Hogg, Rodger Bosch, Paul Alberts, to name a few.
+            {/* everyone who has been exhibited AND appeared at the festival */}
+            including 
+            Ajay Lalu, 
+            Dennis Da Silva, 
+            Derek Gripper, 
+            Gavin Furlonger, 
+            Genevieve Maynard,
+            Guy Tillim, 
+            Herman van Wyk,
+            Josie Borain,
+            Luke Kammies, 
+            Nolan Lister, 
+            Obie Oberholzer, 
+            Roy Zetisky,
+            Sean Wilson,
+            Tiaan van Deventer, 
+            Tim Hopwood, 
+            Tony Meintjes, 
+            and founder Graham Abbott,
+            all who have opened their own exhibitions. 
+            </p>
+            {/* DRUM */}
+            <p>Every year we have a standing exhibit of prints from classic Drum magazine photographers like Bob Gosani, G.R. Naidoo and Ranjith Kally, who each made critical records of life under apartheid.</p>
+            {/* Everyone whose work was exhibited, but didn't appear at the festival */}
+            <p>
+            Here are some of the other famous photographers whose works we have exhibited over the years, including 
+            Billy Monk, 
+            David Goldblatt, 
+            Gerda Genis, 
+            Jillian Edelstein,
+            Johan Wilke, 
+            John Hogg, 
+            Jurgen Schadenberg, 
+            Patrick de Mervelec, 
+            Paul Alberts, 
+            Paul Weinberg, 
+            Pierre Crocquet, 
+            Rashid Lombard, 
+            Robert Koen, 
+            Rodger Bosch and 
+            Roger Ballen,
+            to name a few. 
           </p>
           <p>
             This year’s festival runs from <strong>Friday 11</strong> to{" "}
@@ -199,12 +235,12 @@ export function Bapf2026App() {
           <p>
             The festival based in the Karoolkie cellar features exhibitions,
             workshops and talks, books, cameras and photographs for sale, old
-            movie screenings, and a mobile darkroom. See schedule below.
+            movie screenings, and a mobile darkroom. 
           </p>
           <p>
             The festival was created by visionary photographer Graham Abbott, an
-            analog entrepreneur with a passion for non-digital cameras and
-            vintage analog technology including turntables, VHS machines,
+            analogue entrepreneur with a passion for non-digital cameras and
+            vintage analogue technology including turntables, VHS machines,
             typewriters and movie projectors.
           </p>
           <p>
@@ -212,7 +248,7 @@ export function Bapf2026App() {
             among all generations of the craft of a hand-printed picture made
             with patience and skill,’ says Abbott. ‘The Barrydale Analog
             Photography Festival is bringing old and new work under one roof for
-            public appreciation and to inspire a new era of analog
+            public appreciation and to inspire a new era of analogue
             photographers.’
           </p>
           <aside className="TheFestival__videothing">
@@ -236,7 +272,7 @@ export function Bapf2026App() {
               allowfullscreen
             ></iframe>
           </aside>
-        <BapfImg imageInfo={IMAGES.TheCellerShoot1} hasBorder/>
+        <BapfImg imageInfo={IMAGES.TheCellarShoot1} hasBorder/>
         </Article>
         <CommunityAndYouth2026 />
         <ClosingCelebration2026 />

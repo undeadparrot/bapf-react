@@ -23,7 +23,7 @@ import paulAlbertsPng from "./assets/paul-alberts.png";
 import rogerBallenSquarePng from "./assets/roger-ballen-square.png";
 import seanWilsonSquareJpg from "./assets/sean-wilson-square.jpg";
 import seanWithViewCameraJpg from "./assets/sean-with-view-camera.jpg";
-import TheCellerShoot1Webp from "./assets/The-celler-shoot-1.webp";
+import TheCellarShoot1Webp from "./assets/The-celler-shoot-1.webp";
 import wetplateWorkshop1Png from "./assets/wetplate-Workshop-1.png";
 import cyanotypeWorkshop1Png from "./assets/cyanotype-workshop-1.png";
 import dryplatePoster2024Png from "./assets/dryplate-poster-2024.png";
@@ -150,6 +150,7 @@ import Bapf2026Poster2Png from "./assets/bapf-2026-poster-2.png";
 import Bapf2026Poster3Png from "./assets/bapf-2026-poster-3.png";
 import Bapf2026PosterAlastairJpeg from "./assets/bapf-2026-poster-alastair.jpeg";
 import Bapf2026PosterGenevievePng from "./assets/bapf-2026-poster-genevieve.png";
+import Bapf2026PosterTonyJpeg from "./assets/bapf-2026-poster-tonymeintjes.jpeg";
 import tonyMeintjesSquarePng from "./assets/tony-meintjes-square.png";
 import tonyMeintjesPng from "./assets/tony-meintjes.png";
 import ajayLaluSquarePng from "./assets/ajay-lalu-square.png";
@@ -248,7 +249,7 @@ export const IMAGES = {
     filename: lukeIdentityPosterJpg,
     title: "Poster for Identity by Luke Kammies",
     description:
-      "Poster for exhibition of 'Identity' by artist Luke Kammies at the Karoolkie Kelder gallery as part of the Barrydale Analog Photo Festival 2023",
+      "Poster for exhibition of 'Identity' by artist Luke Kammies at the Karoolkie Kelder gallery as part of the Barrydale Analog Photography Festival 2023",
   },
   LukeTakingPicture: {
     filename: lukeTakingPicturePng,
@@ -344,7 +345,7 @@ export const IMAGES = {
     filename: seanWithViewCameraJpg,
     title: "Sean Wilson with Sinar View Camera",
     description:
-      "Sean Wilson standing outside back of the Karoolkie Kelder with his Sinar view camera, conducting a demonstration of large format photography",
+      "Sean Wilson standing outside back of the Karoolkie Kelder with his Sinar view camera, conducting a demonstration of large-format photography",
   },
   GingerOdesSquare: {
     filename: gingerOdesSquareJpeg,
@@ -352,8 +353,8 @@ export const IMAGES = {
     description: "Ginger Odes in square",
   },
 
-  TheCellerShoot1: {
-    filename: TheCellerShoot1Webp,
+  TheCellarShoot1: {
+    filename: TheCellarShoot1Webp,
     title: "The Cellar Shoot",
     description:
       "Photo shoot in the Karoolkie Kelder venue with a lady and a horse in front of studio strobes, with Graham Abbott photographing",
@@ -363,28 +364,28 @@ export const IMAGES = {
     filename: wetplateWorkshop1Png,
     title: "Wetplate Workshop",
     description:
-      "Wetplate workshop with two women using a large format wetplate camera outdoors.",
+      "Wetplate workshop with two women using a large-format wetplate camera outdoors.",
   },
 
   DryplatePoster2024: {
     filename: dryplatePoster2024Png,
-    title: "Dryplate Workshop",
+    title: "Dry plate Workshop",
     description:
-      "Poster for a workshop teaching dryplate photography and how to coat glass plates with photographic emulsion, to be taught by Nikolai Nielsen at the Barrydale Analog Photo Festival 2024",
+      "Poster for a workshop teaching dry plate photography and how to coat glass plates with photographic emulsion, to be taught by Nikolai Nielsen at the Barrydale Analog Photography Festival 2024",
   },
 
   XrayPoster2024: {
     filename: xrayPoster2024Jpg,
     title: "X-Ray Reversal Workshop",
     description:
-      "Poster for a workshop teaching how to develop x-ray film as a positive slide, to be taught by Nikolai Nielsen at the Barrydale Analog Photo Festival 2024. Take-home kits for black and white reversal will be available on demand.",
+      "Poster for a workshop teaching how to develop x-ray film as a positive slide, to be taught by Nikolai Nielsen at the Barrydale Analog Photography Festival 2024. Take-home kits for black and white reversal will be available on demand.",
   },
 
   WetplatePoster2024: {
     filename: wetplatePoster2024Jpg,
     title: "Introduction to Wetplate Photography Workshop",
     description:
-      "Poster for a workshop teaching how to do wetplate photography, to be taught by wetplate portraitist Sean Wilson at the Barrydale Analog Photo Festival 2024 on Sunday 14 December 2024.",
+      "Poster for a workshop teaching how to do wetplate photography, to be taught by wetplate portraitist Sean Wilson at the Barrydale Analog Photography Festival 2024 on Sunday 14 December 2024.",
   },
 
   WetplatePortraitsPoster2024: {
@@ -409,47 +410,47 @@ export const IMAGES = {
 
   nikolaiDemo: {
     filename: nikolaiDemoJpg,
-    title: "Class of 2023 Dryplate Workshop B",
+    title: "Class of 2023 Dry plate Workshop B",
     description:
-      "Photograph from the BAPF 2023 dryplate workshop and demonstrations",
+      "Photograph from the BAPF 2023 dry plate workshop and demonstrations",
   },
   nikolaiFilm: {
     filename: nikolaiFilmJpg,
-    title: "Dryplate Workshop 2023 Film",
+    title: "Dry Plate Workshop 2023 Film",
     description:
-      "Photograph from the BAPF 2023 dryplate workshop and demonstrations",
+      "Photograph from the BAPF 2023 dry plate workshop and demonstrations",
   },
   nikolaiDryplateSample: {
     filename: nikolaiDryplateSampleJpg,
-    title: "Dryplate Workshop 2023 Dryplate Sample",
+    title: "Dry plate Workshop 2023 Dry plate Sample",
     description:
-      "Photograph from the BAPF 2023 dryplate workshop and demonstrations",
+      "Photograph from the BAPF 2023 dry plate workshop and demonstrations",
   },
   nikolaiChemicals: {
     filename: nikolaiChemicalsJpg,
     title: "Chemicals used in the making of emulsion",
     description:
-      "Photograph from the BAPF 2023 dryplate workshop and demonstrations",
+      "Photograph from the BAPF 2023 dry plate workshop and demonstrations",
   },
   nikolaiPours: {
     filename: nikolaiPoursJpg,
-    title: "Pouring a glass dryplate",
+    title: "Pouring a glass dry plate",
     description:
-      "Photograph from the BAPF 2023 dryplate workshop and demonstrations",
+      "Photograph from the BAPF 2023 dry plate workshop and demonstrations",
   },
 
   AnalogWorkshop1: {
     filename: analogWorkshop1Png,
-    title: "Analog Workshop",
+    title: "Analogue Workshop",
     description:
-      "Scene in the Karoolkie Kelder where two men inspect a contact sheet of 35mm negatives, while two women discuss analog photography in the background",
+      "Scene in the Karoolkie Kelder where two men inspect a contact sheet of 35mm negatives, while two women discuss analogue photography in the background",
   },
 
   WetplateCollodionPoster: {
     filename: wetplateCollodionPosterJpeg,
-    title: "Poster for Wet Plate Collodion Herloom Portraits",
+    title: "Poster for wet-plate collodion heirloom portraits",
     description:
-      "Poster for Wet Plate Collodion Herloom Portraits at Silverlight Studio in the The Bijou, 178 Lower Main Road, Observatory and instagram handle @silverlightcapetown and phone number +27722920630",
+      "Poster for wet-plate collodion heirloom portraits at Silverlight Studio in the The Bijou, 178 Lower Main Road, Observatory and instagram handle @silverlightcapetown and phone number +27722920630",
   },
 
   DelugeoforiginPoster: {
@@ -470,21 +471,21 @@ export const IMAGES = {
     filename: silverlightLogoJpeg,
     title: "Silverlight Logo",
     description:
-      "Logo for Silverlight studio Wet Plate Collodion Portraits with phone number +27722920630 and instagram handle @silverlightcapetown",
+      "Logo for Silverlight studio wet-plate Collodion Portraits with phone number +27722920630 and instagram handle @silverlightcapetown",
   },
 
   BapfProgramme20242: {
     filename: bapfProgramme20242Png,
-    title: "Barrydale Analog Photo Festival 2024 - Programme",
+    title: "Barrydale Analog Photography Festival 2024 - Programme",
     description:
-      "Picture of the Barrydale Analog Photo Festival 2024 event programme, from 13 December 2024 to 21 December 2024 and instagram handle @bapf_art",
+      "Picture of the Barrydale Analog Photography Festival 2024 event programme, from 13 December 2024 to 21 December 2024 and instagram handle @bapf_art",
   },
 
   BapfLogo2: {
     filename: bapfLogo2Jpg,
     title: "BAPF 2024 Logo",
     description:
-      "Logo for Barrydale Analog Photo Festival 2024 with URL https://www.bapf.co.za",
+      "Logo for Barrydale Analog Photography Festival 2024 with URL https://www.bapf.co.za",
   },
 
   HistoryofphotographyPoster: {
@@ -522,9 +523,9 @@ export const IMAGES = {
 
   Logo: {
     filename: LogoWebp,
-    title: "Barrydale Analog Photo Festival Logo",
+    title: "Barrydale Analog Photography Festival Logo",
     description:
-      "Barrydale Analog Photo Festival Logo, picture of 35mm film cassette",
+      "Barrydale Analog Photography Festival Logo, picture of 35mm film cassette",
   },
 
   Bapf2022Poster2: {
@@ -543,40 +544,40 @@ export const IMAGES = {
     filename: karoolkie5Png,
     title: "Inside the Karoolkie Kelder",
     description:
-      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photo Festival",
+      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photography Festival",
   },
 
   Karoolkie4: {
     filename: karoolkie4Png,
     title: "Inside the Karoolkie Kelder",
     description:
-      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photo Festival",
+      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photography Festival",
   },
 
   Karoolkie3: {
     filename: karoolkie3Png,
     title: "Inside the Karoolkie Kelder",
     description:
-      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photo Festival",
+      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photography Festival",
   },
 
   Karoolkie2: {
     filename: karoolkie2Png,
     title: "Inside the Karoolkie Kelder",
     description:
-      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photo Festival",
+      "Interior photo of the Karoolkie Kelder venue for the Barrydale Analog Photography Festival",
   },
 
   Karoolkie1: {
     filename: karoolkie1Png,
     title: "Outside the Karoolkie Kelder",
     description:
-      "Exterior photo of the Karoolkie Kelder venue for the Barrydale Analog Photo Festival",
+      "Exterior photo of the Karoolkie Kelder venue for the Barrydale Analog Photography Festival",
   },
 
   History1: {
     filename: history1Png,
-    title: "History of Barrydale Analog Photo Festival",
+    title: "History of Barrydale Analog Photography Festival",
     description:
       "Photo from the beginnings of BAPF depicting a studio in Graham Abbott's barn studio",
   },
@@ -680,9 +681,9 @@ export const IMAGES = {
   RoyPoster: {
     filename: RoyPosterJpg,
     title:
-      "Poster for exhibition of works by Roy Zetisky at the Barrydale Analog Photo Festival 2024",
+      "Poster for exhibition of works by Roy Zetisky at the Barrydale Analog Photography Festival 2024",
     description:
-      "Poster for exhibition of works by Roy Zetisky at the Barrydale Analog Photo Festival 2024",
+      "Poster for exhibition of works by Roy Zetisky at the Barrydale Analog Photography Festival 2024",
   },
   RoyArt1Crop: {
     filename: RoyArt1CropJpeg,
@@ -749,11 +750,11 @@ export const IMAGES = {
     filename: bapf2023DerekJpg,
     title: "BAPF 2023 Derek Gripper poster",
     description:
-      "Poster for Derek Gripper's live performance in the Karoolkie Kelder for two nights at the Barrydale Analog Photo Festival 2023",
+      "Poster for Derek Gripper's live performance in the Karoolkie Kelder for two nights at the Barrydale Analog Photography Festival 2023",
   },
   bapf2023Dryplateworkshop: {
     filename: bapf2023DryplateworkshopJpg,
-    title: "BAPF 2023 Dryplate Workshop",
+    title: "BAPF 2023 Dry Plate Workshop",
     description: "Picture from BAPF 2023",
   },
   bapf2023Eldersexhibition: {
@@ -769,7 +770,7 @@ export const IMAGES = {
   bapf2023Poster: {
     filename: bapf2023PosterJpg,
     title: "BAPF 2023 Festival Poster",
-    description: "Festival poster from Barrydale Analog Photo Festival 2023",
+    description: "Festival poster from Barrydale Analog Photography Festival 2023",
   },
   bapf2023Programme: {
     filename: bapf2023ProgrammeJpg,
@@ -786,7 +787,7 @@ export const IMAGES = {
   bapf2025Poster: {
     filename: Bapf2025PosterJpg,
     title: "Festival Poster",
-    description: "Festival poster from Barrydale Analog Photo Festival 2025",
+    description: "Festival poster from Barrydale Analog Photography Festival 2025",
   },
 
   Bapf2025RoyZetiskyLadyWithTubeJpeg: {
@@ -825,13 +826,13 @@ export const IMAGES = {
     title:
       "Poster for 'Immortal Impressions' exhibition by Sean Wilson at BAPF2025",
     description:
-      "Poster for 'Immortal Impressions' exhibition by Sean Wilson at Barrydale Analog Photo Festival 2025. An exhibition of 'screentypes'. A discussion and walkabout of the exhibition at 6PM on Friday 12 December at the Karoolkie Gallery in Barrydale.",
+      "Poster for 'Immortal Impressions' exhibition by Sean Wilson at Barrydale Analog Photography Festival 2025. An exhibition of 'screentypes'. A discussion and walkabout of the exhibition at 6PM on Friday 12 December at the Karoolkie Gallery in Barrydale.",
   },
   Bapf2025RoyZetiskyPosterBackinthedayJpeg: {
     filename: Bapf2025RoyZetiskyPosterBackinthedayJpeg,
     title: "Poster for Roy Zetisky exhibition 'Back In The Day' at BAPF2025",
     description:
-      "Poster for 'Back In The Day' exhibition by Roy Zetisky at Barrydale Analog Photo Festival 2025. Talk and exhibition opening at 7PM on 13 December 2025 in the Karoolkie Cellar, Barrydale",
+      "Poster for 'Back In The Day' exhibition by Roy Zetisky at Barrydale Analog Photography Festival 2025. Talk and exhibition opening at 7PM on 13 December 2025 in the Karoolkie Cellar, Barrydale",
   },
   Bapf2025RoyZetiskyPosterWildJpeg: {
     filename: Bapf2025RoyZetiskyPosterWildJpeg,
@@ -845,20 +846,20 @@ export const IMAGES = {
     title:
       "Poster for previously-unseen 'Travels In Basutoland' exhibition by David Goldblatt",
     description:
-      "Poster for 'Travels in Basutoland' exhibition by David Goldblatt at Barrydale Analog Photo Festival 2025. Unseen photographs from the early career of South Africa's legendary documentary phtoographer. Exhibition opening by Brenda Goldblatt. 4PM Tuesday 16 December 2025 at the Old House Gallery, 19 Van Reibeek St, Barrydale, South Africa. With thanks to the David Goldblatt Legacy Trust and Goodman Gallery",
+      "Poster for 'Travels in Basutoland' exhibition by David Goldblatt at Barrydale Analog Photography Festival 2025. Unseen photographs from the early career of South Africa's legendary documentary phtoographer. Exhibition opening by Brenda Goldblatt. 4PM Tuesday 16 December 2025 at the Old House Gallery, 19 Van Reibeek St, Barrydale, South Africa. With thanks to the David Goldblatt Legacy Trust and Goodman Gallery",
   },
   Bapf2025RodgerBoschPosterJpeg: {
     filename: Bapf2025RodgerBoschPosterJpeg,
     title: "Poster for 'Dance for All' exhibition by Rodger Bosch",
     description:
-      "Poster for 'Dance for All' exhibition by Rodger Bosch at Barrydale Analog Photo Festival 2025. A Photo exhibition and talk opening at 10 AM on Sunday 13 December 2025 at the Karoolkie Kelder",
+      "Poster for 'Dance for All' exhibition by Rodger Bosch at Barrydale Analog Photography Festival 2025. A Photo exhibition and talk opening at 10 AM on Sunday 13 December 2025 at the Karoolkie Kelder",
   },
   Bapf2025HermanVanWykPosterJpeg: {
     filename: Bapf2025HermanVanWykPosterJpeg,
     title:
       "Poster for 'Unseen Memories' restrospective exhibition of images by Herman van Wyk at BAPF2025",
     description:
-      "Poster for 'Unseen Memories' restrospective exhibition of images by Herman van Wyk at Barrydale Analog Photo Festival 2025. In collaboration with Gallery F. Opening 12 December at the Karoolkie Kelder.",
+      "Poster for 'Unseen Memories' restrospective exhibition of images by Herman van Wyk at Barrydale Analog Photography Festival 2025. In collaboration with Gallery F. Opening 12 December at the Karoolkie Kelder.",
   },
   Bapf2025ArtistRodgerBosch: {
     filename: Bapf2025ArtistRodgerBoschJpg,
@@ -1014,27 +1015,32 @@ export const IMAGES = {
   bapf2026Poster1: {
     filename: Bapf2026Poster1Jpg,
     title: "Festival Poster",
-    description: "Festival poster from Barrydale Analog Photo Festival 2026",
+    description: "Festival poster from Barrydale Analog Photography Festival 2026",
   },
   bapf2026Poster2: {
     filename: Bapf2026Poster2Png,
     title: "Festival Poster",
-    description: "Festival poster from Barrydale Analog Photo Festival 2026",
+    description: "Festival poster from Barrydale Analog Photography Festival 2026",
   },
   bapf2026Poster3: {
     filename: Bapf2026Poster3Png,
     title: "Festival Poster",
-    description: "Festival poster from Barrydale Analog Photo Festival 2026",
+    description: "Festival poster from Barrydale Analog Photography Festival 2026",
   },
   bapf2026PosterGenevieve: {
     filename: Bapf2026PosterGenevievePng,
     title: "Festival Poster for Genevieve Maynard talk",
-    description: "Festival poster for talk 'Van Dyke Brown, Cyanotype and Salted Paper Processes' by Genevieve Maynard at Barrydale Analog Photo Festival 2026",
+    description: "Festival poster for talk 'Van Dyke Brown, Cyanotype and Salted Paper Processes' by Genevieve Maynard at Barrydale Analog Photography Festival 2026",
+  },
+  bapf2026PosterTony: {
+    filename: Bapf2026PosterTonyJpeg,
+    title: "Festival Poster for Tony Meintjes talk",
+    description: "Festival Poster for Tony Meintjes talk at Barrydale Analog Photography Festival 2026",
   },
   bapf2026PosterAlastair: {
     filename: Bapf2026PosterAlastairJpeg,
     title: "Festival Poster for Alastair Mclachlan talk",
-    description: "Festival poster for talk 'Tickets' by Alastair Mclachlan at Barrydale Analog Photo Festival 2026",
+    description: "Festival poster for talk 'Tickets' by Alastair Mclachlan at Barrydale Analog Photography Festival 2026",
   },
 
   bapf2026ArtTony2: {

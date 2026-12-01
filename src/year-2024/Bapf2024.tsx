@@ -191,13 +191,13 @@ export function Bapf2024App() {
             The festival based in the Karoolkie cellar features exhibitions,
             workshops and talks, books, cameras and photographs for sale, old
             movie screenings, a mobile darkroom and a camera obscura in a
-            vintage caravan for visitors to immerse themselves in the analog
-            experience. See schedule below.
+            vintage caravan for visitors to immerse themselves in the analogue
+            experience.
           </p>
           <p>
             The festival was created by visionary photographer Graham Abbott, an
-            analog entrepreneur with a passion for non-digital cameras and
-            vintage analog technology including turntables, VHS machines,
+            analogue entrepreneur with a passion for non-digital cameras and
+            vintage analogue technology including turntables, VHS machines,
             typewriters and movie projectors.
           </p>
           <p>
@@ -205,8 +205,7 @@ export function Bapf2024App() {
             among all generations of the craft of a hand-printed picture made
             with patience and skill,’ says Abbott. ‘The Barrydale Analog
             Photography Festival is bringing old and new work under one roof for
-            public appreciation and to inspire a new era of analog
-            photographers.’
+            public appreciation and to inspire a new era of analogue photographers.’
           </p>
           <p>
             Among other exhibition highlights this year are photographs from the
@@ -234,7 +233,7 @@ export function Bapf2024App() {
               allowfullscreen
             ></iframe>
           </aside>
-          <BapfImg imageInfo={IMAGES.TheCellerShoot1} />
+          <BapfImg imageInfo={IMAGES.TheCellarShoot1} />
         </Article>
         <TheArt2024 />
         <ContributingArt />

@@ -19,22 +19,22 @@ export function TheSponsors2026() {
         <li>
           <h3>Tothills</h3>
           <p>Film, paper and chemistry for workshops</p>
-          <a href="http://tothills.co.za/">Visit Site →</a>
+          <a href="https://www.instagram.com/photographictreasures1/">Visit Site →</a>
         </li>
         <li>
           <h3>Gallery F</h3>
-          <p>Gavin & Sean Furlonger ongoing commitment to analog</p>
+          <p>Gavin & Sean Furlonger ongoing commitment to analogue</p>
           <a href="http://www.galleryf.co.za/">Visit Site →</a>
         </li>
         <li>
           <h3>Fujifilm</h3>
-          <p>4 years of instant film magic for documentation and new exhibitions</p>
+          <p>Four years of instant film magic for documentation and new exhibitions</p>
           <a href="http://www.fujifilm.com/">Visit Site →</a>
         </li>
         <li>
           <h3>Orms Cape Town</h3>
           <p>Exhibition support and B+W lab</p>
-          <a href="http://www.fujifilm.com/">Visit Site →</a>
+          <a href="https://www.ormsdirect.co.za/">Visit Site →</a>
         </li>
         <li>
           <h3>Cape Film Supply</h3>
@@ -43,7 +43,7 @@ export function TheSponsors2026() {
         </li>
         <li>
           <h3>Truth Photo</h3>
-          <p>Foma film shop on location, in 135, 120, sheet film, and developing chemicals</p>
+          <p>Foma film shop on location, in 35mm, roll-film, sheet film, and developing chemicals</p>
           <a href="https://truth.photo/">Visit Site</a>
         </li>
         <li>

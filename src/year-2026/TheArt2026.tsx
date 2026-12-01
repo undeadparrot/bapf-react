@@ -93,9 +93,9 @@ function TheArt__Alastair2026() {
         <br />
         
         <div>
-          <p>Alastair Mclachlan’s exhibition explores South Africa’s forgotten Drive-ins, once symbols of freedom, adventure and imagination, now slowly fading into history. Through haunting images of decay and neglect, the work reflects on memory, nostalgia and the disappearance of these unique cultural spaces.</p>
+          <p>Alastair Mclachlan’s exhibition explores South Africa’s forgotten drive-ins, once symbols of freedom, adventure and imagination, now slowly fading into history. Through haunting images of decay and neglect, the work reflects on memory, nostalgia and the disappearance of these unique cultural spaces.</p>
 
-          <p>Drawn to the beauty of abandonment and the slow decay of these once vibrant places, Mclachlan revisits the forgotten landscapes of South Africa’s Drive-ins, uncovering their stories and the magic that remains in their ruins.</p>
+          <p>Drawn to the beauty of abandonment and the slow decay of these once vibrant places, Mclachlan revisits the forgotten landscapes of South Africa’s drive-ins, uncovering their stories and the magic that remains in their ruins.</p>
 
           <p>The exhibition presents a collection of alternative photographic printing processes alongside traditional silver gelatin prints, adding texture, depth and a timeless quality to these evocative images.</p>
 
@@ -139,7 +139,7 @@ export function TheArt2026Masonry() {
       <main>
         <p className="TheArt__hideonmobile">
           The Festival has on display some of the very best photographic pieces
-          from South Africa’s highly talented analog photographers.
+          from South Africa’s highly talented analogue photographers.
         </p>
 
         <p className="TheArt__hideonmobile">

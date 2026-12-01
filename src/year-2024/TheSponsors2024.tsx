@@ -17,7 +17,7 @@ export function TheSponsors2024() {
         </li>
         <li>
           <h3>Tothills</h3>
-          <a href="http://tothills.co.za/">Visit Site →</a>
+          <a href="https://www.instagram.com/photographictreasures1/">Visit Site →</a>
         </li>
         <li>
           <h3>The Studiobarn</h3>

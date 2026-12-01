@@ -13,13 +13,13 @@ export function TheHistory2024() {
       <BapfImg imageInfo={IMAGES.History1} hasBorder />
       <p>
         In 2020 when Covid ravaged Graham Abbott’s beloved Barrydale village, he
-        set out to build a world-class analog photography festival to boost
+        set out to build a world-class analogue photography festival to boost
         local tourism and celebrate a dying craft. The idea was formed jointly
         with old friend Johan Wilke, who sadly died before the first event. The
         festival now celebrates his memory.
       </p>
       <p>
-        First calling on friends with old analog prints, Graham has expanded his
+        First calling on friends with old analogue prints, Graham has expanded his
         ambition and created an annual event featuring photographers who hold
         their own on the international stage.
       </p>
