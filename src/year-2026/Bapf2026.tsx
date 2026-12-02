@@ -197,7 +197,7 @@ export function Bapf2026App() {
             all who have opened their own exhibitions. 
             </p>
             {/* DRUM */}
-            <p>Every year we have a standing exhibit of prints from classic Drum magazine photographers like Bob Gosani, G.R. Naidoo and Ranjith Kally, who each made critical records of life under apartheid.</p>
+            <p>For several years we have proudly exhibited prints from classic Drum magazine photographers like Bob Gosani, G.R. Naidoo and Ranjith Kally, who each made critical records of life under apartheid.</p>
             {/* Everyone whose work was exhibited, but didn't appear at the festival */}
             <p>
             Here are some of the other famous photographers whose works we have exhibited over the years, including 

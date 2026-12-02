@@ -150,7 +150,7 @@ import Bapf2026Poster2Png from "./assets/bapf-2026-poster-2.png";
 import Bapf2026Poster3Png from "./assets/bapf-2026-poster-3.png";
 import Bapf2026PosterAlastairJpeg from "./assets/bapf-2026-poster-alastair.jpeg";
 import Bapf2026PosterGenevievePng from "./assets/bapf-2026-poster-genevieve.png";
-import Bapf2026PosterTonyJpeg from "./assets/bapf-2026-poster-tonymeintjes.jpeg";
+import Bapf2026PosterTonyJpeg from "./assets/bapf-2026-poster-tonymeintjes-2.jpg";  
 import tonyMeintjesSquarePng from "./assets/tony-meintjes-square.png";
 import tonyMeintjesPng from "./assets/tony-meintjes.png";
 import ajayLaluSquarePng from "./assets/ajay-lalu-square.png";

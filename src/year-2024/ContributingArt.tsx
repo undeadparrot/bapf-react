@@ -10,7 +10,7 @@ export function ContributingArt() {
       }
     >
       <p>If you have artworks you want to see on display or sale in association with BAPF then
-        please <a href="mailto:grahamabbottphoto@gmail.com">contact</a>
+        please <a href="mailto:grahamabbottphoto@gmail.com">contact</a>&nbsp;
         Graham Abbott with a short bio and some pictures (of yourself and the artworks). We would
         then promote these artworks on the website and social media.
        </p>
